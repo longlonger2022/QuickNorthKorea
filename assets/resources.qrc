@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/assets">
+        <file>images/avatars/kim_il-sung.jpg</file>
+        <file>images/avatars/kim_jong-il.jpg</file>
+        <file>images/avatars/kim_jong-un.jpg</file>
+        <file>images/icon.png</file>
+        <file>videos/kim_jong-un_speech.mp4</file>
+        <file>audio/music.mp3</file>
+        <file>images/north_korea.png</file>
+    </qresource>
+</RCC>
